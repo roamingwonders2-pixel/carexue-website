@@ -39,6 +39,7 @@
   footer{ background:var(--ink); color:#8D97A1; padding:32px 0; font-size:13px;}
   .footer-inner{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; max-width:1200px; margin:0 auto; padding:0 32px;}
   footer a{ color:#8D97A1;}
+  .footer-links{ display:flex; gap:18px; flex-wrap:wrap;}
 </style>
 </head>
 <body>
@@ -55,7 +56,7 @@
     <div class="eyebrow">Legal</div>
     
     <h1>Privacy Policy</h1>
-    <p class="updated">Last updated: October 2026</p>
+    <p class="updated">Last updated: December 2026</p>
 
     <p>Carexue Inc ("Carexue," "we," "us") provides medical equipment sourcing, installation, and servicing to healthcare facilities, and the MedTime medication reminder app. This policy explains what information we collect through this website and the MedTime app, and how we use it.</p>
 
@@ -78,9 +79,33 @@
       <li>Your mobile number, if you choose to add one for text message or WhatsApp alerts</li>
       <li>Your medicines, schedules, dose history, refill counts, appointments and health readings you log</li>
       <li>Messages between a patient and the caregivers they have invited</li>
-      <li>Basic crash and error reports, so we can fix problems in the app</li>
+      <li>Photos you choose to take or pick: a medicine label you scan so the app can fill in the medicine for you, a profile photo, or a test result or report you attach</li>
+      <li>If you subscribe to Premium: your plan, its dates, and a payment reference. Card and bKash details are entered on the payment provider’s own page; we never see or store your full card number</li>
+      <li>Basic crash and error reports (the phone model, app version and what went wrong), so we can fix problems in the app</li>
     </ul>
-    <p>We use this information only to provide MedTime: to remind you, to show your information to the caregivers and doctors you choose to link, and to send the alerts you have asked for. We do not sell your information or use it for advertising. App data is stored with our cloud provider, Google Firebase. You can delete your MedTime account and its data at any time from the Account page in the app, or by contacting us.</p>
+    <p>We use this information only to provide MedTime: to remind you, to show your information to the caregivers and doctors you choose to link, and to send the alerts you have asked for. We do not sell your information, share it for advertising, or use it to build advertising profiles. MedTime has no ads and no third-party tracking.</p>
+
+    <h2 id="permissions">Permissions the app asks for</h2>
+    <ul>
+      <li><strong>Notifications and alarms:</strong> to ring at each dose time, even when the phone is locked or on silent.</li>
+      <li><strong>Camera and photos:</strong> only when you choose to scan a medicine label or add a photo. Photos are not taken in the background.</li>
+    </ul>
+    <p>MedTime does not use your location and does not read your contacts. You can turn permissions off at any time in your phone’s settings.</p>
+
+    <h2 id="services">Services we use</h2>
+    <ul>
+      <li><strong>Google Firebase</strong> (Google LLC): stores your MedTime data, signs you in, and collects crash reports (Firebase Crashlytics).</li>
+      <li><strong>Twilio</strong> and <strong>Meta (WhatsApp)</strong>: deliver the text and WhatsApp alerts you ask for.</li>
+      <li><strong>Stripe</strong> (cards) and <strong>SSLCommerz</strong> (cards and bKash in Bangladesh): process Premium payments.</li>
+      <li><strong>U.S. Food and Drug Administration (openFDA)</strong>: when you look up a medicine, the app searches the FDA’s public medicine list. Only the medicine name or code is sent, never who you are.</li>
+    </ul>
+    <p>Each provider handles your information only to do this job for us. Our Premium and Delete account web pages use Firebase to sign you in, which keeps a sign-in token in your browser until you close the tab.</p>
+
+    <h2 id="children">Children</h2>
+    <p>You must be 18 or older to create a MedTime account. A parent or guardian can add a child as a family profile in their own account and manage the child’s medicines there. We do not knowingly collect information directly from children under 13. If you believe a child has created an account, contact us and we will delete it.</p>
+
+    <h2 id="delete">Deleting your account</h2>
+    <p>You can delete your MedTime account and its data at any time: in the app under <strong>Account &rarr; Edit profile &amp; password &rarr; Delete account</strong>, on our <a href="delete-account.html">Delete account page</a> (no app needed), or by emailing us. Deleting your account also cancels any card subscription.</p>
 
     <h2 id="sms">Text messages (SMS) and WhatsApp</h2>
     <p>If you add your mobile number in MedTime and agree to receive alerts, we send you text messages or WhatsApp messages about your own reminders or the patients you look after: dose reminders, missed-dose alerts and refill reminders. We use Twilio to deliver these messages, and Meta (WhatsApp) for WhatsApp messages.</p>
@@ -88,10 +113,11 @@
     <p>Message frequency varies with your medication schedule. Message and data rates may apply. You can opt out at any time by replying <strong>STOP</strong>, or by removing your number in the app. Reply <strong>HELP</strong> for help, or contact us using the details below.</p>
 
     <h2>Data retention</h2>
-    <p>We retain inquiry and order information, and MedTime account information while your account is open, for as long as reasonably necessary to provide our services and meet any legal, tax, or accounting requirements.</p>
+    <p>We keep website inquiry and order information for as long as reasonably necessary to provide our services and meet legal, tax, or accounting requirements.</p>
+    <p>We keep MedTime data while your account is open. When you delete your account in the app or on the website, your account and health data are deleted straight away. Requests sent by email are completed within 30 days. Records of payments (amount, date and reference, without health information) are kept for up to 7 years as required by tax law. Crash reports are kept for up to 90 days.</p>
 
     <h2>Your choices</h2>
-    <p>You may ask us to delete information you've previously shared with us by contacting us using the details below, unless we're required to retain it for legal or accounting purposes.</p>
+    <p>You can see and correct your MedTime information in the app at any time. You may ask us for a copy of your information, or to delete information you’ve shared with us, by contacting us using the details below, unless we’re required to retain it for legal or accounting purposes. We will reply within 30 days.</p>
 
     <h2>Contact</h2>
     <p>Questions about this policy can be directed to Carexue Inc at <a href="mailto:rasel@carexueinc.com">rasel@carexueinc.com</a> or +1 (347) 691-1210.</p>
@@ -102,6 +128,7 @@
 <footer>
   <div class="footer-inner">
     <div>&copy; 2026 Carexue Inc. All rights reserved.</div>
+    <div class="footer-links"><a href="premium.html">MedTime Premium</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="delete-account.html">Delete account</a></div>
     <div>32 Butler Blvd, Elmont, NY 11003 &nbsp;&middot;&nbsp; <a href="mailto:rasel@carexueinc.com">rasel@carexueinc.com</a></div>
   </div>
 </footer>
